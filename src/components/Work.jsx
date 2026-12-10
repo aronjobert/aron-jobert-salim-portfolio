@@ -1,6 +1,12 @@
 export default function Work() {
     const workDuda = [
         {
+            name: 'Pierina Lissa',
+            icon: './assets/Pierina-Lissa.png',
+            description: 'Client Business Website Build',
+            link: 'https://www.pierinalissamakeup.com/',
+        },
+        {
             name: 'Studio Spinola',
             icon: './assets/studio-spinola.png',
             description: 'Client Business Website Build',
